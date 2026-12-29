@@ -1,9 +1,9 @@
 <!-- yowanda-polish:start -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:2ea44f&height=190&section=header&text=Yowanda&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Software%20builder%20%C2%B7%20AI%20agents%20%C2%B7%20security%20tooling%20%C2%B7%20games&descAlignY=62&descSize=17" alt="Yowanda — software builder" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:2ea44f&height=190&section=header&text=Yowanda&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=Software%20builder%20%C2%B7%20security%20tooling%20%C2%B7%20games&descAlignY=62&descSize=17" alt="Yowanda — software builder" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=760&lines=I+build+AI-native+tools+and+web+apps;Security+research%2C+OSINT+and+agent+systems;Games%2C+experiments+and+open-source+utilities" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=2F81F7&center=true&vCenter=true&width=760&lines=I+build+practical+tools+and+web+apps;Security+research%2C+OSINT+and+automation;Games%2C+experiments+and+open-source+utilities" alt="Typing introduction" />
 
 <br/>
 
@@ -17,9 +17,8 @@
 
 ## 👋 About
 
-I build practical software across **AI agents, web applications, security tooling, OSINT, games and automation**. My work ranges from production-style systems and hackathon products to small, sharp experiments that test one idea end to end.
+I build practical software across **web applications, security tooling, OSINT, games and automation**. My work ranges from production-style systems and hackathon products to small, sharp experiments that test one idea end to end.
 
-- 🤖 **AI systems** — multi-agent workflows, memory, evaluation and developer automation
 - 🛡️ **Security** — bug-bounty tooling, OSINT, evidence graphs and wallet-safety utilities
 - 🌐 **Web products** — fast static apps, dashboards and interactive experiences
 - 🎮 **Games** — esports simulations, draft games and narrative experiments
@@ -35,9 +34,9 @@ I build practical software across **AI agents, web applications, security toolin
 | Project | What it does | Stack |
 |---|---|---|
 | [**residential-flow**](https://github.com/yowanda/residential-flow) | Finds and verifies a residential exit IP on URnetwork's free plan, then exports a Clash config | Python |
-| [**Reckora**](https://github.com/yowanda/Reckora) | AI-native OSINT investigation system with entity resolution and an explainable evidence graph | Python · FastAPI |
-| [**BountyScope**](https://github.com/yowanda/bountyscope) | Browser-native multi-agent tool that scores bug-bounty program suitability before testing | JavaScript |
-| [**Draft Duel**](https://github.com/yowanda/draft-duel) | Five-round esports pick/ban game with adaptive AI rivals and match telemetry | HTML · CSS · JavaScript |
+| [**Reckora**](https://github.com/yowanda/Reckora) | OSINT investigation system with entity resolution and an explainable evidence graph | Python · FastAPI |
+| [**BountyScope**](https://github.com/yowanda/bountyscope) | Browser-native tool that scores bug-bounty program suitability before testing | JavaScript |
+| [**Draft Duel**](https://github.com/yowanda/draft-duel) | Five-round esports pick/ban game with adaptive rivals and match telemetry | HTML · CSS · JavaScript |
 | [**APEX PROTOCOL**](https://github.com/yowanda/apex-protocol) | Offline-first esports dynasty simulation across MOBA, tactical FPS and battle royale | TypeScript · PWA |
 | [**reckora-website**](https://github.com/yowanda/reckora-website) | Official Reckora company website with interactive SVG visuals | HTML · CSS · JavaScript |
 
